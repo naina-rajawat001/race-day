@@ -1,10 +1,16 @@
 # Project Title
 
 > One-line summary of what this project does and who it's for.
+This project is for management team of annual day from this project they will assign race numbers and timing information to runners.
 
 ## Overview
 - **Problem:** What user problem are we solving?
+hard to identity runners from their names so with the help of this project we will give race number to runners and timing information .
+
+
+
 - **Outcome:** What does success look like for a user?
+
 - **MVP (v1.0):** Smallest set of features to prove value.
 - **Stretch (v1.1+):** Nice-to-haves after MVP.
 
@@ -18,7 +24,7 @@
 
 ## Non‑Goals (explicitly out of scope for now)
 - …
-
+0
 ## Tech Stack
 - Core: HTML, CSS, JavaScript (vanilla)
 - Optional: any lightweight libs (document here if used)
